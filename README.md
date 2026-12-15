@@ -7,3 +7,7 @@ The model is experimental and has not been clinically validated. Its predictions
 
 This project is intended only to demonstrate CNN-based image classification and deep learning concepts. It is not a substitute for professional medical advice or evaluation.
 Add a short model limitation noteMake the disclaimer more concise
+
+
+
+#DATASET : https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia
